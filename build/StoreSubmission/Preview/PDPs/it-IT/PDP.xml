@@ -54,14 +54,9 @@ Si tratta di un progetto open source e la partecipazione della community è molt
     
   </DevStudio>
   <ReleaseNotes>
-    Versione __VERSION_NUMBER__
+    Version __VERSION_NUMBER__
 
-- Finalmente è possibile cercare qualsiasi impostazione
-- Nuovo editor nativo per le associazioni di tasti, le azioni e le voci del riquadro comandi.
-- Nuove localizzazioni della community in serbo e ucraino
-- Supporto per il protocollo di tastiera "Kitty" per una codifica dell'input ad alta fedeltà
-
-Per altri dettagli, vedi la pagina delle release di GitHub.
+Please see our GitHub releases page for additional details.
   </ReleaseNotes>
   <ScreenshotCaptions>
     <!-- Valid length: 200 character limit, up to 9 elements per platform -->

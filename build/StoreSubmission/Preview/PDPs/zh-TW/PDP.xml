@@ -56,12 +56,7 @@
   <ReleaseNotes>
     Version __VERSION_NUMBER__
 
-- 終於，提供可搜尋任何設定的功能!
-- 全新原生編輯器，支援按鍵繫結、動作及命令選擇區項目。
-- 新增社群本地語系化，包含塞爾維亞語與烏克蘭語
-- 支援高保真度輸入編碼的「Kitty」鍵盤通訊協定
-
-如需更多詳細資料，請參閱我們的 GitHub 發行版本頁面。
+Please see our GitHub releases page for additional details.
   </ReleaseNotes>
   <ScreenshotCaptions>
     <!-- Valid length: 200 character limit, up to 9 elements per platform -->

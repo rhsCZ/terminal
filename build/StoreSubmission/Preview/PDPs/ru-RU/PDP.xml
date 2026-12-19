@@ -54,14 +54,9 @@
     
   </DevStudio>
   <ReleaseNotes>
-    Версия __VERSION_NUMBER__
+    Version __VERSION_NUMBER__
 
-– Наконец-то появилась возможность поиска любых параметров!
-– Новый собственный редактор для настраиваемых сочетаний клавиш, действий и записей палитры команд.
-– Новые локализации сообщества на сербский и украинский языки
-– Поддержка протокола клавиатуры Kitty для высокоточного кодирования ввода
-
-Дополнительные сведения см. на странице выпусков GitHub.
+Please see our GitHub releases page for additional details.
   </ReleaseNotes>
   <ScreenshotCaptions>
     <!-- Valid length: 200 character limit, up to 9 elements per platform -->
